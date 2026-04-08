@@ -31,5 +31,5 @@ nb = st.navigation(
 )
 
 st.logo('icon.png', size='large')
-st.sidebar.text("Powered by Divyansh")
+st.sidebar.text("Powered by Hardik")
 nb.run()
